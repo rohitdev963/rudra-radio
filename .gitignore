@@ -1,0 +1,28 @@
+# Build outputs & caches
+build/
+output/
+*.apk
+*.apk.sha256
+*.aab
+*.dex
+*.class
+
+# Signing keys (NEVER commit keystores or secrets)
+signing/
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+key.properties
+
+# Local IDE / OS junk
+.idea/
+.vscode/
+.gradle/
+local.properties
+*.iml
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
